@@ -1,0 +1,660 @@
+diff --git a/smali_classes11/com/android/camera/compat/VermeerLeica.smali b/smali_classes11/com/android/camera/compat/VermeerLeica.smali
+new file mode 100644
+index 0000000..d624bb3
+--- /dev/null
++++ b/smali_classes11/com/android/camera/compat/VermeerLeica.smali
+@@ -0,0 +1,630 @@
++.class public Lcom/android/camera/compat/VermeerLeica;
++.super L뙠뙬뙮똭뙮뙪똭뙧뙦뙵뙪뙠뙦똭뙱뙦뙧뙮뙪똭뙀뙬뙮뙮뙬뙭뙈뙰뙦뙱뙪뙦뙰;
++.source "SourceFile"
++
++
++# instance fields
++.field private final y5:Z
++
++
++# direct methods
++.method public constructor <init>(Z)V
++    .locals 0
++
++    invoke-direct {p0}, L뙠뙬뙮똭뙮뙪똭뙧뙦뙵뙪뙠뙦똭뙱뙦뙧뙮뙪똭뙀뙬뙮뙮뙬뙭뙈뙰뙦뙱뙪뙦뙰;-><init>()V
++
++    iput-boolean p1, p0, Lcom/android/camera/compat/VermeerLeica;->y5:Z
++
++    return-void
++.end method
++
++
++# virtual methods
++.method public final A2()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final A7()I
++    .locals 0
++
++    const/16 p0, 0xc
++
++    return p0
++.end method
++
++.method public final E1()Ljava/lang/String;
++    .locals 1
++
++    const p0, 0x33d5e9df
++
++    const-string/jumbo v0, "\ue9ee\ue9e9\ue9e8\ue9e5\ue9ee\ue9ed\ue9ea\ue9ef\ue9ef\ue9ef\ue9e5\ue9ec\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9e4\ue9ee\ue9e7\ue9ef\ue9e5\ue9ee\ue9ed\ue9ea\ue9ef\ue9ef\ue9ef\ue9e5\ue9ee\ue9ed\ue9ea\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9e4\ue9ee\ue9e9\ue9eb\ue9e5\ue9ee\ue9ed\ue9ea\ue9ef\ue9ef\ue9ef\ue9e5\ue9ee\ue9ed\ue9ea\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9e4\ue9ee\ue9e9\ue9e6\ue9e5\ue9ee\ue9ed\ue9ea\ue9ef\ue9ef\ue9ef\ue9e5\ue9ec\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef\ue9ef"
++
++    invoke-static {p0, v0}, LEw/a;->b(ILjava/lang/String;)Ljava/lang/String;
++
++    move-result-object p0
++
++    return-object p0
++.end method
++
++.method public final F1()[I
++    .locals 0
++
++    const/16 p0, 0x10
++
++    filled-new-array {p0}, [I
++
++    move-result-object p0
++
++    return-object p0
++.end method
++
++.method public final G1()I
++    .locals 0
++
++    const/4 p0, 0x6
++
++    return p0
++.end method
++
++.method public final G6()Z
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final H7()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final I()I
++    .locals 0
++
++    const/16 p0, 0x32
++
++    return p0
++.end method
++
++.method public final J2()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final J4()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final J5()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final J6()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final K3()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final K4()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final L4()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final M8()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final N0()J
++    .locals 2
++
++    const-wide/16 v0, 0x37
++
++    return-wide v0
++.end method
++
++.method public final O1()I
++    .locals 0
++
++    const/4 p0, 0x4
++
++    return p0
++.end method
++
++.method public final O5()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final P5()Z
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final Q7()Z
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final R6()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final S0()I
++    .locals 0
++
++    const/16 p0, 0x13b
++
++    return p0
++.end method
++
++.method public final S2()Z
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final S3()Z
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final U0()I
++    .locals 0
++
++    const/16 p0, 0xa
++
++    return p0
++.end method
++
++.method public final W5()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final Y7()I
++    .locals 0
++
++    const/4 p0, -0x1
++
++    return p0
++.end method
++
++.method public final Y8()Z
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final a6()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final a8()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final b2()I
++    .locals 0
++
++    const/16 p0, 0x1780
++
++    return p0
++.end method
++
++.method public final b3()Z
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final d1()[I
++    .locals 3
++
++    const/16 p0, 0x15
++
++    const/16 v0, 0x17
++
++    const/4 v1, 0x0
++
++    const/16 v2, 0x14
++
++    filled-new-array {v1, v2, p0, v0}, [I
++
++    move-result-object p0
++
++    return-object p0
++.end method
++
++.method public final e()Landroid/util/SparseArray;
++    .locals 4
++    .annotation system Ldalvik/annotation/Signature;
++        value = {
++            "()",
++            "Landroid/util/SparseArray<",
++            "[",
++            "Ljava/lang/String;",
++            ">;"
++        }
++    .end annotation
++
++    new-instance p0, Landroid/util/SparseArray;
++
++    const/4 v0, 0x2
++
++    invoke-direct {p0, v0}, Landroid/util/SparseArray;-><init>(I)V
++
++    const-string/jumbo v0, "\ue98d\ue99a\ue99b\ue992\ue996"
++
++    const v1, 0x33d5e9df
++
++    invoke-static {v1, v0}, LEw/a;->b(ILjava/lang/String;)Ljava/lang/String;
++
++    move-result-object v0
++
++    const-string/jumbo v2, "\ue994\ue9e8\ue9ef"
++
++    invoke-static {v1, v2}, LEw/a;->b(ILjava/lang/String;)Ljava/lang/String;
++
++    move-result-object v2
++
++    filled-new-array {v0, v2}, [Ljava/lang/String;
++
++    move-result-object v0
++
++    const-string/jumbo v2, "\ue98f\ue990\ue99c\ue990"
++
++    invoke-static {v1, v2}, LEw/a;->b(ILjava/lang/String;)Ljava/lang/String;
++
++    move-result-object v2
++
++    const-string/jumbo v3, "\ue999\ue9e9\ue9ff\ue98f\ue98d\ue990"
++
++    invoke-static {v1, v3}, LEw/a;->b(ILjava/lang/String;)Ljava/lang/String;
++
++    move-result-object v1
++
++    filled-new-array {v2, v1}, [Ljava/lang/String;
++
++    move-result-object v1
++
++    const/4 v2, 0x0
++
++    invoke-virtual {p0, v2, v0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
++
++    const/4 v0, 0x1
++
++    invoke-virtual {p0, v0, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
++
++    return-object p0
++.end method
++
++.method public final e0()I
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final e5()Z
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final f0()I
++    .locals 0
++
++    const/16 p0, 0x1c2
++
++    return p0
++.end method
++
++.method public final g0()I
++    .locals 0
++
++    const/16 p0, 0x64
++
++    return p0
++.end method
++
++.method public final g4()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final g9()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final i0()Ljava/lang/String;
++    .locals 1
++
++    const p0, 0x33d5e9df
++
++    const-string/jumbo v0, "\ue9ed\ue9f1\ue9e7"
++
++    invoke-static {p0, v0}, LEw/a;->b(ILjava/lang/String;)Ljava/lang/String;
++
++    move-result-object p0
++
++    return-object p0
++.end method
++
++.method public final i2()I
++    .locals 0
++
++    const/16 p0, 0x1780
++
++    return p0
++.end method
++
++.method public final j0()S
++    .locals 0
++
++    sget-object p0, LԬԠԢաԢԦաԬԠԡԩԦԨԫԮԻԮաԜԣԠԸԂԠԻԦԠԡԊԡԺԢ;->b:LԬԠԢաԢԦաԬԠԡԩԦԨԫԮԻԮաԜԣԠԸԂԠԻԦԠԡԊԡԺԢ;
++
++    iget-short p0, p0, LԬԠԢաԢԦաԬԠԡԩԦԨԫԮԻԮաԜԣԠԸԂԠԻԦԠԡԊԡԺԢ;->a:S
++
++    return p0
++.end method
++
++.method public final k4()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final k7()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final l0()I
++    .locals 0
++
++    const/16 p0, 0x2000
++
++    return p0
++.end method
++
++.method public final l7()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final m9()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final o3()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final u()I
++    .locals 0
++
++    const/16 p0, 0x3e8
++
++    return p0
++.end method
++
++.method public final u9()Ljava/lang/String;
++    .locals 1
++
++    const p0, 0x33d5e9df
++
++    const-string/jumbo v0, "\ue9b7\ue9ed\ue9e9\ue9eb"
++
++    invoke-static {p0, v0}, LEw/a;->b(ILjava/lang/String;)Ljava/lang/String;
++
++    move-result-object p0
++
++    return-object p0
++.end method
++
++.method public final w5()Z
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final x5()Z
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final x7()I
++    .locals 0
++
++    const/4 p0, 0x2
++
++    return p0
++.end method
++
++.method public final z()I
++    .locals 0
++
++    const/16 p0, 0x186
++
++    return p0
++.end method
++
++.method public final z8()Z
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final O4()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final P()I
++    .locals 0
++
++    const/4 p0, 0x4
++
++    return p0
++.end method
++
++.method public final U()I
++    .locals 0
++
++    const/4 p0, 0x0
++
++    return p0
++.end method
++
++.method public final U2()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final k5()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final t4()Z
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final Y1()I
++    .locals 0
++
++    const/4 p0, 0x1
++
++    return p0
++.end method
++
++.method public final Y5()Z
++    .locals 0
++
++    iget-boolean p0, p0, Lcom/android/camera/compat/VermeerLeica;->y5:Z
++
++    return p0
++.end method
+diff --git a/smali_classes2/Dw/a.smali b/smali_classes2/Dw/a.smali
+index c1b181c..d239585 100644
+--- a/smali_classes2/Dw/a.smali
++++ b/smali_classes2/Dw/a.smali
+@@ -524,6 +524,19 @@
+ 
+     check-cast v1, L䏖䏚䏘䎛䏘䏜䎛䏑䏐䏃䏜䏖䏐䎛䏖䏚䏘䏘䏚䏛䎛䏶䏚䏘䏘䏚䏛;
+ 
++    instance-of v2, v1, L硂硎硌砏硌硈砏硅硄硗硈硂硄砏硷硄硓硌硄硄硓;
++
++    if-eqz v2, :not_vermeer
++
++    invoke-virtual {v1}, L䏖䏚䏘䎛䏘䏜䎛䏑䏐䏃䏜䏖䏐䎛䏖䏚䏘䏘䏚䏛䎛䏶䏚䏘䏘䏚䏛;->Y5()Z
++
++    move-result v2
++
++    new-instance v1, Lcom/android/camera/compat/VermeerLeica;
++
++    invoke-direct {v1, v2}, Lcom/android/camera/compat/VermeerLeica;-><init>(Z)V
++
++    :not_vermeer
+     sput-object v1, LDw/a;->b:L䏖䏚䏘䎛䏘䏜䎛䏑䏐䏃䏜䏖䏐䎛䏖䏚䏘䏘䏚䏛䎛䏶䏚䏘䏘䏚䏛;
+ 
+     sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
